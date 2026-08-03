@@ -180,7 +180,7 @@ def create_resume():
     referees = [
         "Caroline Mwania - Teleperformance | caroline.mwania@mj.teleperformance.com | 0116049712",
         "Jimmy Gitau - Bridge Talent Group | jimmy@bridgetalentgroup.com | +254 794 768683",
-        "Abraham John - Freelance Remote | Ceo@ajnetworks.co | +254 793 329255"
+        "Abraham John - AJNETWORKS | Ceo@ajnetworks.co | +254 793 329255"
     ]
     pdf.set_font("Helvetica", "", 9.5)
     pdf.set_text_color(45, 55, 72)
