@@ -1,6 +1,6 @@
 # MARY KINYANJUI
 **Junior Full-Stack Support Engineer**  
-Mombasa, Kenya (Willing to relocate to Nairobi) | +254 728 238567 | kinyanjuimary516@gmail.com | [LinkedIn/Portfolio Link]
+Mombasa, Kenya (Willing to relocate to Nairobi) | +254 728 238567 | kinyanjuimary516@gmail.com | [Portfolio](https://kinyanjuiportfolio.netlify.app/)
 
 ---
 

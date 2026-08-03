@@ -30,7 +30,7 @@ def create_resume():
     
     pdf.set_font("Helvetica", "", 9)
     pdf.set_text_color(113, 128, 150)  # Muted grey (Hex #718096)
-    pdf.cell(0, 5, "Mombasa, Kenya (Willing to relocate to Nairobi) | +254 728 238567 | kinyanjuimary516@gmail.com", align="C", new_x="LMARGIN", new_y="NEXT")
+    pdf.cell(0, 5, "Mombasa, Kenya (Willing to relocate to Nairobi) | +254 728 238567 | kinyanjuimary516@gmail.com | Portfolio: kinyanjuiportfolio.netlify.app", align="C", new_x="LMARGIN", new_y="NEXT")
     
     # Horizontal Rule
     pdf.ln(3)
